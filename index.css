@@ -1,0 +1,10 @@
+* {
+box-sizing:border-box;
+margin:auto;
+padding:auto;
+}
+
+body
+{
+    background-color: rgb(100, 25, 25);
+}
